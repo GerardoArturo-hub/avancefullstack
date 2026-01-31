@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Panel HEB</title>
+  <link rel="stylesheet" href="../css/almacen.css">
+</head>
+<body>
+  <div class="header">
+    <div class="logo-user">
+      <img src="../assets/icons/heb-logo.png" alt="HEB Logo">
+      <span class="brand">HEB</span>
+      <span class="user-name" id="userName"></span>
+    </div>
+    <div class="menu">
+      <button id="btnProductos" class="active" onclick="mostrarPanel('productos')">Productos</button>
+      <button id="btnUsuarios" onclick="mostrarPanel('usuarios')">Gestionar Usuarios</button>
+      <button onclick="window.location.href='../frontend/index.html'">Cerrar sesión</button>
+    </div>
+  </div>
+  <div class="panel" id="panelProductos">
+    <h2>Productos</h2>
+    <div class="productos-grid" id="productosGrid"></div>
+  </div>
+  <div class="panel" id="panelUsuarios" style="display:none">
+    <h2>Gestionar Usuarios</h2>
+    <div class="usuarios-table" id="usuariosTable"></div>
+    <div style="margin-top:24px">
+      <input id="nuevoUNombre" placeholder="Nombre usuario">
+      <input id="nuevoUCorreo" placeholder="Correo">
+      <input id="nuevoUPass" placeholder="Contraseña" type="password">
+      <button onclick="agregarUsuario()">Añadir usuario</button>
+      <div style="font-size:0.95em;color:#b80000;margin-top:8px;">* Los nuevos usuarios serán clientes automáticamente</div>
+    </div>
+  </div>
+  <div class="footer">
+    HEB &copy; 2026 |
+    <span class="redes">
+      <a href="#" title="Twitter">🐦</a>
+      <a href="#" title="Facebook">📘</a>
+      <a href="#" title="Instagram">📸</a>
+    </span>
+  </div>
+  <script src="../js/almacen.js"></script>
+</body>
+</html>

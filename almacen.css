@@ -1,0 +1,205 @@
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background: linear-gradient(120deg, #fff 0%, #ffeaea 100%);
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  color: #222;
+}
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff;
+  padding: 18px 40px 18px 24px;
+  box-shadow: 0 2px 12px rgba(184,0,0,0.10);
+  border-bottom: 2px solid #ffeaea;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+.logo-user {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+.logo-user img {
+  width: 60px;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(184,0,0,0.10);
+}
+.logo-user .brand {
+  color: #b80000;
+  font-size: 2em;
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-left: 8px;
+}
+.user-name {
+  font-size: 1.1em;
+  color: #333;
+  margin-left: 18px;
+  background: #ffeaea;
+  padding: 6px 18px;
+  border-radius: 8px;
+  font-weight: 500;
+}
+.menu {
+  display: flex;
+  gap: 24px;
+}
+.menu button {
+  background: none;
+  border: none;
+  color: #b80000;
+  font-size: 1.1em;
+  font-weight: bold;
+  cursor: pointer;
+  padding: 8px 18px;
+  border-radius: 6px;
+  transition: background 0.2s, color 0.2s;
+  outline: none;
+}
+.menu button.active, .menu button:focus, .menu button:hover {
+  background: #ffeaea;
+  color: #d32f2f;
+  box-shadow: 0 2px 8px rgba(184,0,0,0.08);
+}
+.panel {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 32px 0 24px 0;
+  min-height: 60vh;
+}
+.productos-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 36px;
+  width: 90%;
+  max-width: 900px;
+  margin: 0 auto;
+  justify-items: center;
+}
+.product-card {
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 18px rgba(184,0,0,0.10);
+  padding: 22px 16px 18px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  transition: box-shadow 0.2s;
+  min-width: 160px;
+  max-width: 180px;
+  margin: 0 auto;
+  border: 1.5px solid #ffeaea;
+}
+.product-card img {
+  width: 64px;
+  margin-bottom: 10px;
+  border-radius: 8px;
+  background: #fff;
+  box-shadow: 0 2px 8px rgba(184,0,0,0.08);
+}
+.product-card .nombre {
+  font-size: 1.15em;
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #b80000;
+  letter-spacing: 1px;
+}
+.product-card .acciones {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+  align-items: center;
+}
+.product-card button {
+  background: #b80000;
+  color: #fff;
+  border: none;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  font-size: 1.3em;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.product-card button:hover {
+  background: #d32f2f;
+  transform: scale(1.08);
+}
+.usuarios-table {
+  width: 90%;
+  max-width: 700px;
+  background: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 18px rgba(184,0,0,0.10);
+  margin: 0 auto;
+  padding: 18px 0 18px 0;
+  border: 1.5px solid #ffeaea;
+}
+.usuarios-table table {
+  width: 100%;
+  border-collapse: collapse;
+}
+.usuarios-table th, .usuarios-table td {
+  padding: 12px 8px;
+  text-align: center;
+}
+.usuarios-table th {
+  color: #b80000;
+  font-size: 1.1em;
+  border-bottom: 2px solid #ffeaea;
+  letter-spacing: 1px;
+}
+.usuarios-table td {
+  border-bottom: 1px solid #f0f0f0;
+  font-size: 1em;
+}
+.usuarios-table tr:last-child td {
+  border-bottom: none;
+}
+.usuarios-table .acciones button {
+  background: #b80000;
+  color: #fff;
+  border: none;
+  border-radius: 5px;
+  padding: 5px 12px;
+  font-size: 0.95em;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+.usuarios-table .acciones button:hover {
+  background: #d32f2f;
+}
+.footer {
+  background: #fff;
+  text-align: center;
+  padding: 18px 0 10px 0;
+  color: #b80000;
+  font-size: 1em;
+  border-top: 1.5px solid #ffeaea;
+  margin-top: 24px;
+  letter-spacing: 1px;
+}
+.footer .redes {
+  margin-top: 8px;
+}
+.footer .redes a {
+  margin: 0 8px;
+  color: #b80000;
+  font-size: 1.2em;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+.footer .redes a:hover {
+  color: #d32f2f;
+}

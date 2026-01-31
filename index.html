@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>HEB Gestión</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      background: linear-gradient(135deg, #fff 0%, #ffeaea 100%);
+      min-height: 100vh;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+    }
+    .logo-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin-bottom: 24px;
+    }
+    .logo-container img {
+      width: 120px;
+      margin-bottom: 8px;
+    }
+    .logo-container span {
+      font-size: 1.5em;
+      color: #b80000;
+      font-weight: bold;
+      letter-spacing: 2px;
+    }
+    #loginForm, #registroForm {
+      background: #fff;
+      padding: 36px 28px 28px 28px;
+      border-radius: 14px;
+      box-shadow: 0 4px 24px rgba(184,0,0,0.10);
+      min-width: 340px;
+      text-align: center;
+      margin-bottom: 16px;
+      border: 1.5px solid #ffeaea;
+    }
+    h2 {
+      color: #b80000;
+      margin-bottom: 22px;
+      font-size: 1.4em;
+      letter-spacing: 1px;
+    }
+    input {
+      width: 92%;
+      padding: 12px;
+      margin: 12px 0;
+      border: 1.5px solid #e0e0e0;
+      border-radius: 6px;
+      font-size: 17px;
+      background: #fafafa;
+      transition: border 0.2s;
+    }
+    input:focus {
+      border: 1.5px solid #b80000;
+      outline: none;
+      background: #fff;
+    }
+    button {
+      background: linear-gradient(90deg, #b80000 60%, #d32f2f 100%);
+      color: #fff;
+      border: none;
+      padding: 12px 28px;
+      border-radius: 6px;
+      font-size: 17px;
+      cursor: pointer;
+      margin-top: 12px;
+      font-weight: bold;
+      box-shadow: 0 2px 8px rgba(184,0,0,0.08);
+      transition: background 0.2s, transform 0.1s;
+    }
+    button:hover {
+      background: linear-gradient(90deg, #d32f2f 60%, #b80000 100%);
+      transform: translateY(-2px) scale(1.03);
+    }
+    a {
+      color: #b80000;
+      text-decoration: none;
+      font-weight: bold;
+      cursor: pointer;
+      transition: color 0.2s;
+    }
+    a:hover {
+      text-decoration: underline;
+      color: #d32f2f;
+    }
+    p {
+      margin-top: 18px;
+      font-size: 1em;
+    }
+  </style>
+</head>
+<body>
+
+
+<div class="logo-container">
+  <img src="../assets/icons/heb-logo.png" alt="HEB Logo" onerror="this.style.display='none'">
+  <span>HEB Gestión</span>
+</div>
+
+<div id="loginForm">
+  <h2>Iniciar Sesión</h2>
+  <input id="lCorreo" placeholder="Correo">
+  <input id="lPass" placeholder="Contraseña" type="password">
+  <button onclick="login()">Entrar</button>
+  <p>¿No tienes cuenta? <a href="#" onclick="mostrarRegistro()">Regístrate</a></p>
+</div>
+
+<div id="registroForm" style="display:none">
+  <h2>Registro de Usuario</h2>
+  <input id="uNombre" placeholder="Nombre">
+  <input id="uCorreo" placeholder="Correo">
+  <input id="uPass" placeholder="Contraseña" type="password">
+  <button onclick="crearUsuario()">Registrar</button>
+  <p>¿Ya tienes cuenta? <a href="#" onclick="mostrarLogin()">Inicia sesión</a></p>
+</div>
+
+<script src="../js/login.js"></script>
+<script>
+function mostrarRegistro() {
+  document.getElementById('loginForm').style.display = 'none';
+  document.getElementById('registroForm').style.display = 'block';
+}
+function mostrarLogin() {
+  document.getElementById('loginForm').style.display = 'block';
+  document.getElementById('registroForm').style.display = 'none';
+}
+</script>
+
+</body>
+</html>
